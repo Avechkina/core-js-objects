@@ -415,7 +415,7 @@ const cssSelectorBuilder = {
     element(value) {
       if (this.isElem)
         throw new Error(
-          'Element, id and pseudo-element should not occur more then one time inside the selector'
+          'Element, id and pseudo-element should not occur more than one time inside the selector'
         );
       this.checkOrder('element');
       this.selector += value;
@@ -426,7 +426,7 @@ const cssSelectorBuilder = {
     id(value) {
       if (this.isId)
         throw new Error(
-          'Element, id and pseudo-element should not occur more then one time inside the selector'
+          'Element, id and pseudo-element should not occur more than one time inside the selector'
         );
       this.checkOrder('id');
       this.selector += `#${value}`;
@@ -455,7 +455,7 @@ const cssSelectorBuilder = {
     pseudoElement(value) {
       if (this.isPseudo)
         throw new Error(
-          'Element, id and pseudo-element should not occur more then one time inside the selector'
+          'Element, id and pseudo-element should not occur more than one time inside the selector'
         );
       this.checkOrder('pseudoElement');
       this.selector += `::${value}`;
